@@ -1,0 +1,12 @@
+{
+  "deployment": {
+    "name": "fn-risk-scorer",
+    "stack": "node24",
+    "type": "advancedio",
+    "env_variables": {}
+  },
+  "execution": {
+    "main": "index.js",
+    "execution_context": "admin"
+  }
+}

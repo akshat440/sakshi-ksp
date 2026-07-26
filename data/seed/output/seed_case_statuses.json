@@ -1,0 +1,30 @@
+[
+  {
+    "CaseStatusID": 1,
+    "CaseStatusName": "Under Investigation"
+  },
+  {
+    "CaseStatusID": 2,
+    "CaseStatusName": "Charge Sheeted"
+  },
+  {
+    "CaseStatusID": 3,
+    "CaseStatusName": "Closed \u2014 Undetected"
+  },
+  {
+    "CaseStatusID": 4,
+    "CaseStatusName": "Closed \u2014 False Case"
+  },
+  {
+    "CaseStatusID": 5,
+    "CaseStatusName": "Pending Trial"
+  },
+  {
+    "CaseStatusID": 6,
+    "CaseStatusName": "Conviction"
+  },
+  {
+    "CaseStatusID": 7,
+    "CaseStatusName": "Acquittal"
+  }
+]

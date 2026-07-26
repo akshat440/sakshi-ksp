@@ -1,0 +1,12 @@
+{
+  "name": "fn-trend-engine",
+  "version": "1.0.0",
+  "main": "index.js",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "zcatalyst-sdk-node": "^3.4.0"
+  }
+}

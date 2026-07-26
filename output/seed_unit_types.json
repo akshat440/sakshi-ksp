@@ -1,0 +1,9 @@
+[
+  {
+    "UnitTypeID": 1,
+    "UnitTypeName": "Police Station",
+    "CityDistState": "District",
+    "Hierarchy": 5,
+    "Active": 1
+  }
+]

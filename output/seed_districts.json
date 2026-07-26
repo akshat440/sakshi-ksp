@@ -1,0 +1,344 @@
+[
+  {
+    "id": 1,
+    "name": "Bengaluru City",
+    "range": "Commissionerate",
+    "ipc": 37181,
+    "sll": 19291,
+    "lat": 12.9716,
+    "lng": 77.5946
+  },
+  {
+    "id": 2,
+    "name": "Mysuru City",
+    "range": "Commissionerate",
+    "ipc": 2224,
+    "sll": 1040,
+    "lat": 12.2958,
+    "lng": 76.6394
+  },
+  {
+    "id": 3,
+    "name": "Hubballi Dharwad City",
+    "range": "Commissionerate",
+    "ipc": 1488,
+    "sll": 1160,
+    "lat": 15.3647,
+    "lng": 75.124
+  },
+  {
+    "id": 4,
+    "name": "Mangaluru City",
+    "range": "Commissionerate",
+    "ipc": 2278,
+    "sll": 1205,
+    "lat": 12.9141,
+    "lng": 74.856
+  },
+  {
+    "id": 5,
+    "name": "Belagavi City",
+    "range": "Commissionerate",
+    "ipc": 1655,
+    "sll": 652,
+    "lat": 15.8497,
+    "lng": 74.4977
+  },
+  {
+    "id": 6,
+    "name": "Kalaburagi City",
+    "range": "Commissionerate",
+    "ipc": 1730,
+    "sll": 1010,
+    "lat": 17.3297,
+    "lng": 76.82
+  },
+  {
+    "id": 7,
+    "name": "Bengaluru Dist",
+    "range": "Central",
+    "ipc": 6433,
+    "sll": 1187,
+    "lat": 13.1,
+    "lng": 77.58
+  },
+  {
+    "id": 8,
+    "name": "Bengaluru South",
+    "range": "Central",
+    "ipc": 3644,
+    "sll": 936,
+    "lat": 12.92,
+    "lng": 77.62
+  },
+  {
+    "id": 9,
+    "name": "Tumakuru",
+    "range": "Central",
+    "ipc": 5961,
+    "sll": 2509,
+    "lat": 13.3379,
+    "lng": 77.1173
+  },
+  {
+    "id": 10,
+    "name": "Kolar",
+    "range": "Central",
+    "ipc": 2245,
+    "sll": 505,
+    "lat": 13.1362,
+    "lng": 78.1294
+  },
+  {
+    "id": 11,
+    "name": "Chickballapura",
+    "range": "Central",
+    "ipc": 2542,
+    "sll": 1619,
+    "lat": 13.4355,
+    "lng": 77.7315
+  },
+  {
+    "id": 12,
+    "name": "K.G.F",
+    "range": "Central",
+    "ipc": 782,
+    "sll": 360,
+    "lat": 12.958,
+    "lng": 78.27
+  },
+  {
+    "id": 13,
+    "name": "Chitradurga",
+    "range": "Eastern",
+    "ipc": 4098,
+    "sll": 1740,
+    "lat": 14.2251,
+    "lng": 76.398
+  },
+  {
+    "id": 14,
+    "name": "Davanagere",
+    "range": "Eastern",
+    "ipc": 3385,
+    "sll": 1386,
+    "lat": 14.4644,
+    "lng": 75.9218
+  },
+  {
+    "id": 15,
+    "name": "Shivamogga",
+    "range": "Eastern",
+    "ipc": 4840,
+    "sll": 2155,
+    "lat": 13.9299,
+    "lng": 75.5681
+  },
+  {
+    "id": 16,
+    "name": "Haveri",
+    "range": "Eastern",
+    "ipc": 2406,
+    "sll": 1155,
+    "lat": 14.7962,
+    "lng": 75.3988
+  },
+  {
+    "id": 17,
+    "name": "Dakshina Kannada",
+    "range": "Western",
+    "ipc": 1816,
+    "sll": 417,
+    "lat": 12.8438,
+    "lng": 74.9958
+  },
+  {
+    "id": 18,
+    "name": "Udupi",
+    "range": "Western",
+    "ipc": 2249,
+    "sll": 752,
+    "lat": 13.3409,
+    "lng": 74.7421
+  },
+  {
+    "id": 19,
+    "name": "Chikkamagaluru",
+    "range": "Western",
+    "ipc": 2722,
+    "sll": 1488,
+    "lat": 13.3161,
+    "lng": 75.772
+  },
+  {
+    "id": 20,
+    "name": "Uttara Kannada",
+    "range": "Western",
+    "ipc": 2334,
+    "sll": 1596,
+    "lat": 14.795,
+    "lng": 74.6985
+  },
+  {
+    "id": 21,
+    "name": "Belagavi Dist",
+    "range": "Northern",
+    "ipc": 4535,
+    "sll": 2059,
+    "lat": 15.8497,
+    "lng": 74.4977
+  },
+  {
+    "id": 22,
+    "name": "Bagalkot",
+    "range": "Northern",
+    "ipc": 2208,
+    "sll": 1362,
+    "lat": 16.1826,
+    "lng": 75.6961
+  },
+  {
+    "id": 23,
+    "name": "Vijayapur",
+    "range": "Northern",
+    "ipc": 3062,
+    "sll": 1992,
+    "lat": 16.8302,
+    "lng": 75.71
+  },
+  {
+    "id": 24,
+    "name": "Dharwad",
+    "range": "Northern",
+    "ipc": 1016,
+    "sll": 625,
+    "lat": 15.4589,
+    "lng": 75.0078
+  },
+  {
+    "id": 25,
+    "name": "Gadag",
+    "range": "Northern",
+    "ipc": 1043,
+    "sll": 1225,
+    "lat": 15.4316,
+    "lng": 75.6355
+  },
+  {
+    "id": 26,
+    "name": "Kalaburagi",
+    "range": "North Eastern",
+    "ipc": 2683,
+    "sll": 1025,
+    "lat": 17.3297,
+    "lng": 76.82
+  },
+  {
+    "id": 27,
+    "name": "Bidar",
+    "range": "North Eastern",
+    "ipc": 3054,
+    "sll": 1172,
+    "lat": 17.9104,
+    "lng": 77.5199
+  },
+  {
+    "id": 28,
+    "name": "Yadgir",
+    "range": "North Eastern",
+    "ipc": 1622,
+    "sll": 1093,
+    "lat": 16.7713,
+    "lng": 77.1383
+  },
+  {
+    "id": 29,
+    "name": "Mysuru Dist",
+    "range": "Southern",
+    "ipc": 4952,
+    "sll": 912,
+    "lat": 12.2958,
+    "lng": 76.6394
+  },
+  {
+    "id": 30,
+    "name": "Mandya",
+    "range": "Southern",
+    "ipc": 4780,
+    "sll": 1150,
+    "lat": 12.5218,
+    "lng": 76.8951
+  },
+  {
+    "id": 31,
+    "name": "Chamarajanagar",
+    "range": "Southern",
+    "ipc": 2068,
+    "sll": 844,
+    "lat": 11.9261,
+    "lng": 76.9436
+  },
+  {
+    "id": 32,
+    "name": "Hassan",
+    "range": "Southern",
+    "ipc": 4781,
+    "sll": 1366,
+    "lat": 13.0033,
+    "lng": 76.1004
+  },
+  {
+    "id": 33,
+    "name": "Kodagu",
+    "range": "Southern",
+    "ipc": 1724,
+    "sll": 600,
+    "lat": 12.4196,
+    "lng": 75.7382
+  },
+  {
+    "id": 34,
+    "name": "Ballari",
+    "range": "Ballari",
+    "ipc": 1924,
+    "sll": 1961,
+    "lat": 15.1394,
+    "lng": 76.9214
+  },
+  {
+    "id": 35,
+    "name": "Koppal",
+    "range": "Ballari",
+    "ipc": 1945,
+    "sll": 1255,
+    "lat": 15.3511,
+    "lng": 76.1541
+  },
+  {
+    "id": 36,
+    "name": "Raichur",
+    "range": "Ballari",
+    "ipc": 2813,
+    "sll": 1458,
+    "lat": 16.212,
+    "lng": 77.3566
+  },
+  {
+    "id": 37,
+    "name": "Vijayanagara",
+    "range": "Ballari",
+    "ipc": 1781,
+    "sll": 1467,
+    "lat": 15.175,
+    "lng": 76.52
+  },
+  {
+    "id": 38,
+    "name": "Karnataka Railways",
+    "range": "Special",
+    "ipc": 662,
+    "sll": 138,
+    "lat": 12.9716,
+    "lng": 77.5946
+  }
+]

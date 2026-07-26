@@ -1,0 +1,788 @@
+[
+  {
+    "SectionCode": "103",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 103 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "104",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 104 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "109",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 109 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "117",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 117 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "118",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 118 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "115",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 115 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "137",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 137 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "138",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 138 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "309",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 309 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "310",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 310 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "305",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 305 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "303",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 303 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "303",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 303 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "316",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 316 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "317",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 317 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "336",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 336 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "338",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 338 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "63",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 63 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "64",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 64 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 66 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "74",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 74 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "75",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 75 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "76",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 76 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "137",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 137 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "79",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 79 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "80",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 80 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "85",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 85 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "86",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 86 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "DV",
+    "SectionDescription": "Section 3 of DV",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "DV",
+    "SectionDescription": "Section 4 of DV",
+    "Active": 1
+  },
+  {
+    "SectionCode": "18",
+    "ActCode": "DV",
+    "SectionDescription": "Section 18 of DV",
+    "Active": 1
+  },
+  {
+    "SectionCode": "19",
+    "ActCode": "DV",
+    "SectionDescription": "Section 19 of DV",
+    "Active": 1
+  },
+  {
+    "SectionCode": "5",
+    "ActCode": "ITP",
+    "SectionDescription": "Section 5 of ITP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "6",
+    "ActCode": "ITP",
+    "SectionDescription": "Section 6 of ITP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "7",
+    "ActCode": "ITP",
+    "SectionDescription": "Section 7 of ITP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "8",
+    "ActCode": "ITP",
+    "SectionDescription": "Section 8 of ITP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 4 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "6",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 6 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "7",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 7 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "8",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 8 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "9",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 9 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "10",
+    "ActCode": "POCSO",
+    "SectionDescription": "Section 10 of POCSO",
+    "Active": 1
+  },
+  {
+    "SectionCode": "137",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 137 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "140",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 140 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "9",
+    "ActCode": "PCMA",
+    "SectionDescription": "Section 9 of PCMA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "10",
+    "ActCode": "PCMA",
+    "SectionDescription": "Section 10 of PCMA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "11",
+    "ActCode": "PCMA",
+    "SectionDescription": "Section 11 of PCMA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "CLPRA",
+    "SectionDescription": "Section 3 of CLPRA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "14",
+    "ActCode": "CLPRA",
+    "SectionDescription": "Section 14 of CLPRA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "43",
+    "ActCode": "IT",
+    "SectionDescription": "Section 43 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66A",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66A of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "43",
+    "ActCode": "IT",
+    "SectionDescription": "Section 43 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "43",
+    "ActCode": "IT",
+    "SectionDescription": "Section 43 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66F",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66F of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66E",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66E of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67A",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67A of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66E",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66E of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67A",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67A of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "43",
+    "ActCode": "IT",
+    "SectionDescription": "Section 43 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "67B",
+    "ActCode": "IT",
+    "SectionDescription": "Section 67B of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66D",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66D of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "66C",
+    "ActCode": "IT",
+    "SectionDescription": "Section 66C of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "43",
+    "ActCode": "IT",
+    "SectionDescription": "Section 43 of IT",
+    "Active": 1
+  },
+  {
+    "SectionCode": "20",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 20 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "21",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 21 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "22",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 22 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "23",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 23 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "29",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 29 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "25",
+    "ActCode": "NDPS",
+    "SectionDescription": "Section 25 of NDPS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "25",
+    "ActCode": "ARMS",
+    "SectionDescription": "Section 25 of ARMS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "27",
+    "ActCode": "ARMS",
+    "SectionDescription": "Section 27 of ARMS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "EXP",
+    "SectionDescription": "Section 3 of EXP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "EXP",
+    "SectionDescription": "Section 4 of EXP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "5",
+    "ActCode": "EXP",
+    "SectionDescription": "Section 5 of EXP",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "SCST",
+    "SectionDescription": "Section 3 of SCST",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "SCST",
+    "SectionDescription": "Section 4 of SCST",
+    "Active": 1
+  },
+  {
+    "SectionCode": "103",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 103 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "78",
+    "ActCode": "KPA",
+    "SectionDescription": "Section 78 of KPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "87",
+    "ActCode": "KPA",
+    "SectionDescription": "Section 87 of KPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "79",
+    "ActCode": "KPA",
+    "SectionDescription": "Section 79 of KPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "80",
+    "ActCode": "KPA",
+    "SectionDescription": "Section 80 of KPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "32",
+    "ActCode": "KEA",
+    "SectionDescription": "Section 32 of KEA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "34",
+    "ActCode": "KEA",
+    "SectionDescription": "Section 34 of KEA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "BUDS",
+    "SectionDescription": "Section 3 of BUDS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "BUDS",
+    "SectionDescription": "Section 4 of BUDS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "5",
+    "ActCode": "BUDS",
+    "SectionDescription": "Section 5 of BUDS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "7",
+    "ActCode": "PCA",
+    "SectionDescription": "Section 7 of PCA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "8",
+    "ActCode": "PCA",
+    "SectionDescription": "Section 8 of PCA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "13",
+    "ActCode": "PCA",
+    "SectionDescription": "Section 13 of PCA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "3",
+    "ActCode": "KPCI",
+    "SectionDescription": "Section 3 of KPCI",
+    "Active": 1
+  },
+  {
+    "SectionCode": "4",
+    "ActCode": "KPCI",
+    "SectionDescription": "Section 4 of KPCI",
+    "Active": 1
+  },
+  {
+    "SectionCode": "190",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 190 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "191",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 191 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "194",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 194 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "187",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 187 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "188",
+    "ActCode": "BNS",
+    "SectionDescription": "Section 188 of BNS",
+    "Active": 1
+  },
+  {
+    "SectionCode": "13",
+    "ActCode": "UAPA",
+    "SectionDescription": "Section 13 of UAPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "16",
+    "ActCode": "UAPA",
+    "SectionDescription": "Section 16 of UAPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "17",
+    "ActCode": "UAPA",
+    "SectionDescription": "Section 17 of UAPA",
+    "Active": 1
+  },
+  {
+    "SectionCode": "18",
+    "ActCode": "UAPA",
+    "SectionDescription": "Section 18 of UAPA",
+    "Active": 1
+  }
+]

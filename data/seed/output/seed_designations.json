@@ -1,0 +1,32 @@
+[
+  {
+    "DesignationID": 1,
+    "DesignationName": "Station House Officer (SHO)",
+    "Active": 1,
+    "SortOrder": 1
+  },
+  {
+    "DesignationID": 2,
+    "DesignationName": "Investigating Officer (IO)",
+    "Active": 1,
+    "SortOrder": 2
+  },
+  {
+    "DesignationID": 3,
+    "DesignationName": "Inspector",
+    "Active": 1,
+    "SortOrder": 3
+  },
+  {
+    "DesignationID": 4,
+    "DesignationName": "Sub-Inspector",
+    "Active": 1,
+    "SortOrder": 4
+  },
+  {
+    "DesignationID": 5,
+    "DesignationName": "Constable",
+    "Active": 1,
+    "SortOrder": 5
+  }
+]

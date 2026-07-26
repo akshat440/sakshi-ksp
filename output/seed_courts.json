@@ -1,0 +1,268 @@
+[
+  {
+    "CourtID": 1,
+    "CourtName": "Bengaluru City District & Sessions Court",
+    "DistrictID": 1,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 2,
+    "CourtName": "Mysuru City District & Sessions Court",
+    "DistrictID": 2,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 3,
+    "CourtName": "Hubballi Dharwad City District & Sessions Court",
+    "DistrictID": 3,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 4,
+    "CourtName": "Mangaluru City District & Sessions Court",
+    "DistrictID": 4,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 5,
+    "CourtName": "Belagavi City District & Sessions Court",
+    "DistrictID": 5,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 6,
+    "CourtName": "Kalaburagi City District & Sessions Court",
+    "DistrictID": 6,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 7,
+    "CourtName": "Bengaluru Dist District & Sessions Court",
+    "DistrictID": 7,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 8,
+    "CourtName": "Bengaluru South District & Sessions Court",
+    "DistrictID": 8,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 9,
+    "CourtName": "Tumakuru District & Sessions Court",
+    "DistrictID": 9,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 10,
+    "CourtName": "Kolar District & Sessions Court",
+    "DistrictID": 10,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 11,
+    "CourtName": "Chickballapura District & Sessions Court",
+    "DistrictID": 11,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 12,
+    "CourtName": "K.G.F District & Sessions Court",
+    "DistrictID": 12,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 13,
+    "CourtName": "Chitradurga District & Sessions Court",
+    "DistrictID": 13,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 14,
+    "CourtName": "Davanagere District & Sessions Court",
+    "DistrictID": 14,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 15,
+    "CourtName": "Shivamogga District & Sessions Court",
+    "DistrictID": 15,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 16,
+    "CourtName": "Haveri District & Sessions Court",
+    "DistrictID": 16,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 17,
+    "CourtName": "Dakshina Kannada District & Sessions Court",
+    "DistrictID": 17,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 18,
+    "CourtName": "Udupi District & Sessions Court",
+    "DistrictID": 18,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 19,
+    "CourtName": "Chikkamagaluru District & Sessions Court",
+    "DistrictID": 19,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 20,
+    "CourtName": "Uttara Kannada District & Sessions Court",
+    "DistrictID": 20,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 21,
+    "CourtName": "Belagavi Dist District & Sessions Court",
+    "DistrictID": 21,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 22,
+    "CourtName": "Bagalkot District & Sessions Court",
+    "DistrictID": 22,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 23,
+    "CourtName": "Vijayapur District & Sessions Court",
+    "DistrictID": 23,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 24,
+    "CourtName": "Dharwad District & Sessions Court",
+    "DistrictID": 24,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 25,
+    "CourtName": "Gadag District & Sessions Court",
+    "DistrictID": 25,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 26,
+    "CourtName": "Kalaburagi District & Sessions Court",
+    "DistrictID": 26,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 27,
+    "CourtName": "Bidar District & Sessions Court",
+    "DistrictID": 27,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 28,
+    "CourtName": "Yadgir District & Sessions Court",
+    "DistrictID": 28,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 29,
+    "CourtName": "Mysuru Dist District & Sessions Court",
+    "DistrictID": 29,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 30,
+    "CourtName": "Mandya District & Sessions Court",
+    "DistrictID": 30,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 31,
+    "CourtName": "Chamarajanagar District & Sessions Court",
+    "DistrictID": 31,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 32,
+    "CourtName": "Hassan District & Sessions Court",
+    "DistrictID": 32,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 33,
+    "CourtName": "Kodagu District & Sessions Court",
+    "DistrictID": 33,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 34,
+    "CourtName": "Ballari District & Sessions Court",
+    "DistrictID": 34,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 35,
+    "CourtName": "Koppal District & Sessions Court",
+    "DistrictID": 35,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 36,
+    "CourtName": "Raichur District & Sessions Court",
+    "DistrictID": 36,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 37,
+    "CourtName": "Vijayanagara District & Sessions Court",
+    "DistrictID": 37,
+    "StateID": 1,
+    "Active": 1
+  },
+  {
+    "CourtID": 38,
+    "CourtName": "Karnataka Railways District & Sessions Court",
+    "DistrictID": 38,
+    "StateID": 1,
+    "Active": 1
+  }
+]

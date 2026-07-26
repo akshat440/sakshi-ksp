@@ -1,0 +1,25 @@
+{
+  "functions": {
+    "targets": [
+      "fn-fir-query",
+      "fn-case-summary",
+      "fn-graph-builder",
+      "fn-risk-scorer",
+      "fn-trend-engine",
+      "fn-alert-dispatcher",
+      "fn-kannada-voice"
+    ],
+    "ignore": [],
+    "source": "functions"
+  },
+  "client": {
+    "source": "sakshi-frontend",
+    "plugin": "zcatalyst-cli-plugin-react"
+  },
+  "appsail": [
+    {
+      "source": ".",
+      "name": "sakshi-appsail"
+    }
+  ]
+}

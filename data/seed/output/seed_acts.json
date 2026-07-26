@@ -1,0 +1,104 @@
+[
+  {
+    "ActCode": "BNS",
+    "ActDescription": "BNS",
+    "ShortName": "BNS",
+    "Active": 1
+  },
+  {
+    "ActCode": "DV",
+    "ActDescription": "DV",
+    "ShortName": "DV",
+    "Active": 1
+  },
+  {
+    "ActCode": "ITP",
+    "ActDescription": "ITP",
+    "ShortName": "ITP",
+    "Active": 1
+  },
+  {
+    "ActCode": "POCSO",
+    "ActDescription": "POCSO",
+    "ShortName": "POCSO",
+    "Active": 1
+  },
+  {
+    "ActCode": "PCMA",
+    "ActDescription": "PCMA",
+    "ShortName": "PCMA",
+    "Active": 1
+  },
+  {
+    "ActCode": "CLPRA",
+    "ActDescription": "CLPRA",
+    "ShortName": "CLPRA",
+    "Active": 1
+  },
+  {
+    "ActCode": "IT",
+    "ActDescription": "IT",
+    "ShortName": "IT",
+    "Active": 1
+  },
+  {
+    "ActCode": "NDPS",
+    "ActDescription": "NDPS",
+    "ShortName": "NDPS",
+    "Active": 1
+  },
+  {
+    "ActCode": "ARMS",
+    "ActDescription": "ARMS",
+    "ShortName": "ARMS",
+    "Active": 1
+  },
+  {
+    "ActCode": "EXP",
+    "ActDescription": "EXP",
+    "ShortName": "EXP",
+    "Active": 1
+  },
+  {
+    "ActCode": "SCST",
+    "ActDescription": "SCST",
+    "ShortName": "SCST",
+    "Active": 1
+  },
+  {
+    "ActCode": "KPA",
+    "ActDescription": "KPA",
+    "ShortName": "KPA",
+    "Active": 1
+  },
+  {
+    "ActCode": "KEA",
+    "ActDescription": "KEA",
+    "ShortName": "KEA",
+    "Active": 1
+  },
+  {
+    "ActCode": "BUDS",
+    "ActDescription": "BUDS",
+    "ShortName": "BUDS",
+    "Active": 1
+  },
+  {
+    "ActCode": "PCA",
+    "ActDescription": "PCA",
+    "ShortName": "PCA",
+    "Active": 1
+  },
+  {
+    "ActCode": "KPCI",
+    "ActDescription": "KPCI",
+    "ShortName": "KPCI",
+    "Active": 1
+  },
+  {
+    "ActCode": "UAPA",
+    "ActDescription": "UAPA",
+    "ShortName": "UAPA",
+    "Active": 1
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "RankID": 1,
+    "RankName": "Constable",
+    "Hierarchy": 10,
+    "Active": 1
+  },
+  {
+    "RankID": 2,
+    "RankName": "Head Constable",
+    "Hierarchy": 9,
+    "Active": 1
+  },
+  {
+    "RankID": 3,
+    "RankName": "ASI",
+    "Hierarchy": 8,
+    "Active": 1
+  },
+  {
+    "RankID": 4,
+    "RankName": "PSI",
+    "Hierarchy": 7,
+    "Active": 1
+  },
+  {
+    "RankID": 5,
+    "RankName": "PI",
+    "Hierarchy": 6,
+    "Active": 1
+  },
+  {
+    "RankID": 6,
+    "RankName": "CPI",
+    "Hierarchy": 5,
+    "Active": 1
+  },
+  {
+    "RankID": 7,
+    "RankName": "DSP",
+    "Hierarchy": 4,
+    "Active": 1
+  },
+  {
+    "RankID": 8,
+    "RankName": "SP",
+    "Hierarchy": 3,
+    "Active": 1
+  }
+]

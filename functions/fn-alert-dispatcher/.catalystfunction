@@ -1,0 +1,8 @@
+{
+  "name": "fn-alert-dispatcher",
+  "type": "AdvancedIO",
+  "runtime": "nodejs24.x",
+  "handler": "index",
+  "memory": 256,
+  "timeout": 60
+}
